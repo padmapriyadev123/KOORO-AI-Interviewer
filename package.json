@@ -1,0 +1,15 @@
+{
+  "name": "mock-interview-agent",
+  "version": "1.0.0",
+  "description": "KOORO, an AI mock interviewer: a 3D robot that takes your interview with camera and mic and scores you. Free Groq models + Pocket TTS voice.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server.js --demo",
+    "voice": "uvx pocket-tts serve --host 127.0.0.1 --port 8000"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
