@@ -278,7 +278,7 @@ http.createServer(async (req, res) => {
     console.error(err);
     if (!res.headersSent) send(res, err.status || 500, { error: err.message || 'Server error' });
   }
-}).listen(PORT, '127.0.0.1', () => {
+}).listen(PORT, '0.0.0.0', () => {
   console.log(`\n  Mock Interview Agent is running →  http://localhost:${PORT}\n`);
   if (MOCK) console.log('  DEMO MODE: canned questions and scores, no AI calls.');
   else console.log(KEY ? '  Groq key: found in .env' : '  Groq key: MISSING. Paste your key into .env and save it (no restart needed).');
